@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-16T12:23:08 IST" name="Default suite" finished-at="2025-08-16T12:23:19 IST" duration-ms="10729">
+    <groups>
+    </groups>
+    <test started-at="2025-08-16T12:23:08 IST" name="Default test" finished-at="2025-08-16T12:23:19 IST" duration-ms="10729">
+      <class name="ExcelTestingData.TC_005">
+        <test-method is-config="true" signature="Browser()[pri:0, instance:ExcelTestingData.TC_005@5aebe890]" started-at="2025-08-16T12:23:08 IST" name="Browser" finished-at="2025-08-16T12:23:08 IST" duration-ms="23" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Browser -->
+        <test-method is-config="true" signature="LaunchApp()[pri:0, instance:ExcelTestingData.TC_005@5aebe890]" started-at="2025-08-16T12:23:09 IST" name="LaunchApp" finished-at="2025-08-16T12:23:13 IST" duration-ms="3962" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LaunchApp -->
+        <test-method signature="Adactin(java.util.HashMap)[pri:0, instance:ExcelTestingData.TC_005@5aebe890]" started-at="2025-08-16T12:23:13 IST" name="Adactin" description="To valid data" data-provider="HotelRegistration" finished-at="2025-08-16T12:23:15 IST" duration-ms="2423" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{Captcha=India, Email=Mahesh@006@gmail.com, Confirm Password=Mahe@123, ExpTitle=Adactin.com - New User Registration, Full Name=Prince Mahesh, username=Mahesh0806, Password=Mahe@123}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Adactin -->
+        <test-method is-config="true" signature="ending()[pri:0, instance:ExcelTestingData.TC_005@5aebe890]" started-at="2025-08-16T12:23:15 IST" name="ending" finished-at="2025-08-16T12:23:19 IST" duration-ms="3580" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ending -->
+      </class> <!-- ExcelTestingData.TC_005 -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
